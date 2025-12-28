@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chronosphere</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+</head>
+<body>
+    <form class="container" action="{{url_for('read_form')}}" method="post">
+        <input type="text" class="input-menu" placeholder="Link Here (recommended)" name="Link">
+        <input type="text" class="input-menu" placeholder="File name (optional)" name="File Name">
+        <button class="btn" type="submit">Check Formats</button>
+    </form>
+</body>
+</html>

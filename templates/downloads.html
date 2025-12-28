@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Downloading File</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+</head>
+<body>
+    <form action="{{url_for('downloadFunction')}}" class="container-2" method="post">
+        <div class="radio-btn">
+            {% for format in FormatList %}
+            <div class="each-radio-btn">
+                <input type="radio" name="pixel" id="radio-{{format}}" value={{format}}>
+                <label class="label-text" for="radio-{{format}}">{{format}}</label>
+            </div>
+            {% endfor %}
+        </div>
+        <div class="checkbox">
+            <input type="checkbox" name="checkbox" id="check" value="1">
+            <label class="checkbox-label" for="check">Without Audio</label>
+        </div>
+        <button class="btn" type="submit">Download</button>
+    </form>
+</body>
+</html>

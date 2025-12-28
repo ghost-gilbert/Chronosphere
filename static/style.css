@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+10&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    background-color: #1A1A1D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    /* margin: auto; */
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    height: 20rem;
+}
+
+.container-2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    height: max-content;
+    padding: 2rem 0;
+}
+
+.input-menu{
+    padding: 1rem 2rem;
+    background-color: white;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    font-size: 1.5rem;
+}
+
+.btn{
+    padding: 1rem 2rem;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    background-color: rgb(37, 131, 255);
+    color: whitesmoke;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.btn:hover{
+    background-color: whitesmoke;
+    color: rgb(37, 131, 255);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.checkbox{
+    color: rgb(248, 230, 230);
+    font-weight: 600;
+    font-size: 1.4rem;
+    padding: 2rem 0;
+}
+.radio-btn{
+    width: 50rem;
+    color: white;
+    font-weight: 600;
+    font-size: 1.4rem;
+    display: grid;
+    grid-template-columns: 1.4fr 1.4fr 1.4fr;
+    gap: 1rem;
+    height: max-content;
+}
+
+.each-radio-btn{
+    padding: 1rem 2rem;
+    display: inline-block;
+}
+
+.label-text{
+    padding-left: 0.2rem;
+}
+
+@media screen and (max-width: 480px) {
+    
+    .radio-btn{
+        width: 30rem;
+        color: white;
+        font-weight: 600;
+        font-size: 1.4rem;
+        display: grid;
+        grid-template-columns: 1.4fr 1.4fr;
+        gap: 1rem;
+        height: max-content;
+    }
+}
+
+@media screen and (max-width: 370px){
+    .input-menu{
+        width: 22rem
+    }
+}
