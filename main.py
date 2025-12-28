@@ -1,5 +1,4 @@
 from flask import Flask, render_template, request, send_file, redirect
-from io import BytesIO
 from backend import download_video, list_formats, download_audio
 import os
 
