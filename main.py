@@ -1,7 +1,6 @@
 from flask import Flask, render_template, request, send_file, redirect
 from backend import download_video, list_formats, download_audio
 import os
-import shutil
 
 if not os.path.exists("Videos"):
     os.mkdir("Videos")
