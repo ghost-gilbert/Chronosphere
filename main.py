@@ -74,4 +74,4 @@ def downloadFunction():
     return send_file(f"Videos/{titles[0]}", as_attachment=True)
 
 if __name__=='__main__':
-    app.run(debug=True)
+    app.run()
